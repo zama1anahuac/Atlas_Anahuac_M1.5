@@ -1,0 +1,277 @@
+[
+  {
+    "id": "MET-01",
+    "order": 1,
+    "title": "Estructura general de la investigación y del documento final",
+    "resources": [
+      {
+        "code": "8372",
+        "title": "Estructura de una tesis doctoral",
+        "new": false,
+        "originalFilename": "8372 estructura de una tesis doctoral.jpg"
+      },
+      {
+        "code": "8472",
+        "title": "Estructura del documento final según el enfoque de investigación",
+        "new": true,
+        "originalFilename": "8472 estructura del documento final según el enfoque de investigación..png"
+      }
+    ]
+  },
+  {
+    "id": "MET-02",
+    "order": 2,
+    "title": "Selección del tema y formulación de preguntas",
+    "resources": [
+      {
+        "code": "8373",
+        "title": "Cómo seleccionar un tema",
+        "new": false,
+        "originalFilename": "8373 cómo seleccionar un tema.jpg"
+      },
+      {
+        "code": "8345",
+        "title": "Desarrollo del tema a partir de la revisión de literatura",
+        "new": false,
+        "originalFilename": "8345 desarrollo del tema a partir de la revisión de literatura..jpg"
+      },
+      {
+        "code": "8366",
+        "title": "Tipos de preguntas de investigación",
+        "new": false,
+        "originalFilename": "8366 tipos de preguntas de investigación.jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-03",
+    "order": 3,
+    "title": "Revisión de literatura y fundamentación teórica",
+    "resources": [
+      {
+        "code": "8344",
+        "title": "Marco teórico",
+        "new": false,
+        "originalFilename": "8344 marco teórico..jpg"
+      },
+      {
+        "code": "8507",
+        "title": "Estructura de una revisión de literatura",
+        "new": true,
+        "originalFilename": "8507 estructura de una revisión de literatura..jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-04",
+    "order": 4,
+    "title": "Paradigmas, enfoques y diseño metodológico",
+    "resources": [
+      {
+        "code": "8512",
+        "title": "Paradigmas de investigación",
+        "new": true,
+        "originalFilename": "8512 paradigmas de investigación.png"
+      },
+      {
+        "code": "8471",
+        "title": "Clasificación de la investigación",
+        "new": true,
+        "originalFilename": "8471 clasificación de la investigación.jpg"
+      },
+      {
+        "code": "8346",
+        "title": "Investigación cualitativa",
+        "new": false,
+        "originalFilename": "8346 investigación cualitativa.jpg"
+      },
+      {
+        "code": "8375",
+        "title": "Investigación cuantitativa",
+        "new": false,
+        "originalFilename": "8375 investigación cuantitativa.jpg"
+      },
+      {
+        "code": "8470",
+        "title": "Metodología de una investigación o tesis",
+        "new": true,
+        "originalFilename": "8470 metodología de una investigación o tesis.jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-05",
+    "order": 5,
+    "title": "Hipótesis y variables de investigación",
+    "resources": [
+      {
+        "code": "8395",
+        "title": "Hipótesis en la investigación",
+        "new": false,
+        "originalFilename": "8395 hipótesis en la investigación..jpg"
+      },
+      {
+        "code": "8426",
+        "title": "Tipos de variables en investigación",
+        "new": false,
+        "originalFilename": "8426 tipos de variables en investigación.jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-06",
+    "order": 6,
+    "title": "Técnicas de investigación y trabajo de campo",
+    "resources": [
+      {
+        "code": "8518",
+        "title": "Observación participante y preparación del trabajo de campo",
+        "new": true,
+        "originalFilename": "8518 observación participante y preparación del trabajo de campo.png"
+      }
+    ]
+  },
+  {
+    "id": "MET-07",
+    "order": 7,
+    "title": "Fundamentos estadísticos y análisis descriptivo",
+    "resources": [
+      {
+        "code": "8431",
+        "title": "Estadística y análisis de datos",
+        "new": false,
+        "originalFilename": "8431 estadística y análisis de datos..jpg"
+      },
+      {
+        "code": "8427",
+        "title": "Síntesis de conceptos estadísticos",
+        "new": false,
+        "originalFilename": "8427 síntesis de conceptos estadísticos.jpg"
+      },
+      {
+        "code": "8412",
+        "title": "Estadística descriptiva",
+        "new": false,
+        "originalFilename": "8412 estadística descriptiva.jpg"
+      },
+      {
+        "code": "8425",
+        "title": "Curtosis explicada",
+        "new": false,
+        "originalFilename": "8425 curtosis explicada.jpg"
+      },
+      {
+        "code": "8508",
+        "title": "Curtosis en estadística",
+        "new": true,
+        "originalFilename": "8508 curtosis en estadística.jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-08",
+    "order": 8,
+    "title": "Inferencia y selección de pruebas estadísticas",
+    "resources": [
+      {
+        "code": "8424",
+        "title": "Valor p",
+        "new": false,
+        "originalFilename": "8424 valor p.jpg"
+      },
+      {
+        "code": "8432",
+        "title": "Selección de la prueba estadística",
+        "new": false,
+        "originalFilename": "8432 selección de la prueba estadística.jpg"
+      },
+      {
+        "code": "8510",
+        "title": "Panorama de pruebas estadísticas",
+        "new": true,
+        "originalFilename": "8510 panorama de pruebas estadísticas.jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-09",
+    "order": 9,
+    "title": "Modelos de regresión y fundamentos estadísticos de la IA",
+    "resources": [
+      {
+        "code": "8422",
+        "title": "Modelos de regresión",
+        "new": false,
+        "originalFilename": "8422 modelos de regresión.jpg"
+      },
+      {
+        "code": "8411",
+        "title": "Algoritmos de regresión",
+        "new": false,
+        "originalFilename": "8411 algoritmos de regresión;.jpg"
+      },
+      {
+        "code": "8509",
+        "title": "Fórmulas, modelos y métodos de análisis de regresión",
+        "new": true,
+        "originalFilename": "8509 fórmulas, modelos.jpg"
+      },
+      {
+        "code": "8429",
+        "title": "Fundamentos estadísticos de la IA",
+        "new": false,
+        "originalFilename": "8429 fundamentos estadísticos de la IA..jpg"
+      }
+    ]
+  },
+  {
+    "id": "MET-10",
+    "order": 10,
+    "title": "Resultados, redacción académica y sustentación",
+    "resources": [
+      {
+        "code": "8477",
+        "title": "Resultados de una investigación o tesis",
+        "new": true,
+        "originalFilename": "8477 resultados de una investigación o tesis.jpg"
+      },
+      {
+        "code": "8433",
+        "title": "Presentación de resultados",
+        "new": false,
+        "originalFilename": "8433 presentación de resultados.jpg"
+      },
+      {
+        "code": "8374",
+        "title": "Ejemplo comentado de conclusiones",
+        "new": false,
+        "originalFilename": "8374 ejemplo comentado de conclusiones..jpg"
+      },
+      {
+        "code": "8521",
+        "title": "Conectores y recursos textuales",
+        "new": true,
+        "originalFilename": "8521 conectores y recursos textuales..jpg"
+      },
+      {
+        "code": "8528",
+        "title": "Saludo inicial y apertura de la sustentación",
+        "new": true,
+        "originalFilename": "8528 saludo inicial y apertura de la sustentación..png"
+      }
+    ]
+  },
+  {
+    "id": "MET-11",
+    "order": 11,
+    "title": "Herramientas de IA para el aprendizaje y la investigación",
+    "resources": [
+      {
+        "code": "8520",
+        "title": "Veinte prompts para aprender e investigar con NotebookLM",
+        "new": true,
+        "originalFilename": "8520 veinte prompts para aprender e investigar con NotebookLM.jpg"
+      }
+    ]
+  }
+]
